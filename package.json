@@ -1,0 +1,22 @@
+{
+  "name": "bloopa",
+  "version": "0.0.1",
+  "description": "A discord bot that is awesome.",
+  "main": "src/client.js",
+  "scripts": {
+    "test": "none"
+  },
+  "repository": {
+    "type": "git",
+    "url": "none"
+  },
+  "author": "Luc Cocchia",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.22.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "fetch": "^1.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}

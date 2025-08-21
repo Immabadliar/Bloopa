@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <h1>Welcome, <%= user.username %>!</h1>
+  <img src="<%= user.avatar ? `https://cdn.discordapp.com/avatars/${user.id}/${user.avatar}.png` : '' %>" width="100">
+  <p>ID: <%= user.id %></p>
+  <p>Discriminator: <%= user.discriminator %></p>
+
+  <h2>Servers you manage</h2>
+  <ul>
+    <% if (servers) { %>
+      <% servers.forEach(server => { %>
+        <li><%= server.name %> (ID: <%= server.id %>)</li>
+      <% }) %>
+    <% } else { %>
+      <li>No servers found</li>
+    <% } %>
+  </ul>
+
+  <a href="/">Logout</a>
+</body>
+</html>
